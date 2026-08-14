@@ -1,7 +1,7 @@
 ---
 name: github-safe-push
 description: Ship leak-proof GitHub repos with README and banner.
-version: 0.2.0
+version: 0.2.1
 author: Chad Keith
 license: MIT
 platforms: [linux, macos, windows]
@@ -13,7 +13,7 @@ metadata:
 
 # GitHub Safe Push
 
-How every Chad Keith project is published. Auth is `github-auth`. PRs are `github-pr-workflow`. Repo create/settings are `github-repo-management`. This skill is the ship: secrets stay off git, the remote stays clean, and the public page looks like a real product.
+How every Chad Keith project leaves this machine. Auth is `github-auth`. PRs are `github-pr-workflow`. Repo create/settings are `github-repo-management`. This skill is the ship: secrets stay off git, the remote stays clean, and the public page looks like a real product.
 
 No exceptions. Skills, plugins, apps, scripts — if it is code, it gets a repo.
 
@@ -65,7 +65,7 @@ Do this before the first push. Criterion: each box has a file or a live GitHub s
 2. **License** — MIT, `Copyright (c) <year> Chad Keith`.
 3. **Semver package** — `package.json` (and `VERSION`) at `0.1.0` for new work. Bump: patch = fix, minor = feature, major = break. Tag `v<version>`.
 4. **CHANGELOG.md** — Keep a Changelog, newest first, `## [0.1.0] - YYYY-MM-DD`.
-5. **Banner** — generate `assets/banner.png` (landscape, title + one-line promise, no people, no extra words). README points at that path.
+5. **Banner** — `assets/banner.png`, landscape. **Wordmarks and any banner with readable text must be rendered** (PIL, SVG, or a real design tool). Diffusion/image-gen is a hard fail for text. slop-cop any graphic before commit. KILL = do not push.
 6. **Idiot-proof README** — non-technical. Windows + macOS + Linux commands. What it is, install, use, config, troubleshooting. No home-directory paths. Author line: Chad Keith.
 7. **Star CTA** — top *and* bottom of the README. One click, no guilt trip.
 8. **Buy Me a Coffee** — `https://www.buymeacoffee.com/chadpkeith` in the README (top and bottom) and `.github/FUNDING.yml`.

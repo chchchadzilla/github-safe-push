@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-111827?style=flat-square">
+  <img alt="Version 0.2.1" src="https://img.shields.io/badge/version-0.2.1-111827?style=flat-square">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-0f172a?style=flat-square">
   <img alt="Hermes skill" src="https://img.shields.io/badge/hermes-skill-c9a227?style=flat-square">
   <img alt="Platforms" src="https://img.shields.io/badge/os-Windows%20%7C%20macOS%20%7C%20Linux-555?style=flat-square">
@@ -159,7 +159,7 @@ On the new repo:
 - Wiki: off unless the project actually needs one
 - Topics: `hermes-agent`, `hermes-skill`, `git`, `github`, `secrets`, `security`
 - Description: one sentence, same promise as the banner
-- Release: tag `v0.2.0` (or whatever `VERSION` says)
+- Release: tag `v0.2.1` (or whatever `VERSION` says)
 
 ## What every new project must include
 
@@ -187,7 +187,7 @@ This skill treats a ship as incomplete until all of these exist:
 - **MINOR** — new capability, old steps still work
 - **PATCH** — fix, wording, ignore-list hole
 
-This repo is **0.2.0**. The `0.x` line may still move. Tag every published version as `vMAJOR.MINOR.PATCH`.
+This repo is **0.2.1**. The `0.x` line may still move. Tag every published version as `vMAJOR.MINOR.PATCH`.
 
 ## Config
 

@@ -1,6 +1,6 @@
 {
   "name": "github-safe-push",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Hermes skill: leak-proof GitHub pushes, ignored secrets, professional ship.",
   "author": "Chad Keith",
   "license": "MIT",

@@ -5,6 +5,13 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-08-14
+
+### Fixed
+
+- Replaced the diffusion banner (GITHUIP / ighnred) with a rendered wordmark
+- slop-cop is now a hard gate on graphics; text banners cannot be image-gen
+
 ## [0.2.0] - 2026-08-14
 
 ### Added
