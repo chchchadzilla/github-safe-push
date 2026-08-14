@@ -1,0 +1,38 @@
+{
+  "name": "github-safe-push",
+  "version": "0.2.0",
+  "description": "Hermes skill: leak-proof GitHub pushes, ignored secrets, professional ship.",
+  "author": "Chad Keith",
+  "license": "MIT",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chchchadzilla/github-safe-push.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chchchadzilla/github-safe-push/issues"
+  },
+  "homepage": "https://github.com/chchchadzilla/github-safe-push#readme",
+  "funding": {
+    "type": "buymeacoffee",
+    "url": "https://www.buymeacoffee.com/chadpkeith"
+  },
+  "keywords": [
+    "hermes-agent",
+    "hermes-skill",
+    "git",
+    "github",
+    "secrets",
+    "security",
+    "readme"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "VERSION",
+    "assets/banner.png",
+    ".env.example"
+  ]
+}

@@ -1,0 +1,45 @@
+# Secrets — never track, never commit, never push
+.env
+.env.*
+!.env.example
+local.env
+*.local.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+id_dsa
+id_ecdsa
+*.p12
+*.pfx
+credentials.json
+secrets.json
+.npmrc
+.pypirc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build
+dist/
+build/
+*.log
